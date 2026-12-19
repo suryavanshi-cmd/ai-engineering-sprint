@@ -9,3 +9,7 @@ Use a dedicated repository containing only the course's public teaching material
 ## Adding lessons
 
 Create lessons/lesson-NN.html using the CSS and ASD layout in the previous lesson. Link the corresponding planned row in index.html, change its status to Ready, and add a next-lesson link in the preceding page. For hourly publishing, use the lesson scheduler with an authenticated, repository-scoped writer; GitHub Pages serves what is pushed but does not generate lessons. No credentials belong in this repository.
+
+## Interview practice
+
+Every lesson opens with an interview-ready answer, a whiteboard flow, a visual comparison, and a follow-up question and answer. The home page includes 3-day, 12-day and 24-day study plans. All interview content is embedded directly in the HTML and works without JavaScript.
